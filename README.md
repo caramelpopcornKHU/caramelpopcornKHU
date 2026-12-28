@@ -8,6 +8,12 @@
 
 ## 대표 프로젝트
 
+### 전국 지도 서비스
+
+`개인` `2026.12` `PostGIS · Spring · Elasticsearch · FastAPI · MapLibre`
+
+[![전국 지도 서비스 전체 아키텍처: 공공데이터 적재부터 타일·장소·주소 서버, 웹 지도까지](docs/images/korea-map-architecture.webp)](docs/images/korea-map-architecture.webp)
+
 ### 전국 지오코더
 
 `개인` `2026.12` `Python · PostGIS · FastAPI`
